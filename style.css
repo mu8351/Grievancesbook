@@ -1,0 +1,888 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background-color: #E7E1D6;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.navigations ul {
+    padding: 5px 8px;
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+}
+
+.navigations a {
+    letter-spacing: 0.9px;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    text-decoration: none;
+}
+
+.navigations a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.logo a {
+    letter-spacing: 0.9px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+#Menuicon {
+    display: none;
+    width: 28px;
+}
+
+.navmenu {
+    display: none;
+}
+
+.Hero-section {
+    width: 100%;
+    height: 580px;
+    background-color: #EDE9E1;
+}
+
+.Hero-section {
+    padding: 20px 60px;
+    display: flex;
+}
+
+.asideheroimg {
+    padding: 70px 0px;
+}
+
+.heroimg {
+    width: 380px;
+    height: 380px;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+}
+
+.heroheadings {
+    padding: 120px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.mainheading {
+    letter-spacing: 0.9px;
+    font-size: 30px;
+    font-weight: 500;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+.subheading {
+    letter-spacing: 0.9px;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(40, 40, 40);
+}
+
+.heroctabtns {
+    display: flex;
+    gap: 2rem;
+}
+
+.getbook {
+    padding: 12px 62px;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+    background-color: black;
+    color: #EDE9E1;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.Previewbook {
+    padding: 12px 45px;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+    background-color: black;
+    color: #EDE9E1;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+#Grievances {
+    width: 100%;
+    height: auto;
+    padding: 20px 0px;
+}
+
+.bookheading {
+    padding: 16px 0px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-size: 28px;
+    font-weight: 500;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+.bookscontant {
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.booksecimg img {
+    width: 380px;
+    height: 380px;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+}
+
+.booksecaside {
+    padding: 18px 0px;
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: column;
+}
+
+.storybehindheading {
+    letter-spacing: 0.9px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.Grievancesstory {
+    width: 550px;
+    line-height: 24px;
+    letter-spacing: 0.9px;
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(29, 29, 29);
+}
+
+#Aboutus {
+    width: 100%;
+    height: auto;
+    padding: 20px 0px;
+}
+
+.AbouthAuthorheading {
+    background-color: #EDE9E1;
+    padding: 16px 0px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-size: 28px;
+    font-weight: 500;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+.Authorcontant {
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aboutsecheading {
+    margin: 75px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.Authorheading {
+    letter-spacing: 0.9px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.Authorpara {
+    width: 550px;
+    line-height: 24px;
+    letter-spacing: 0.9px;
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(29, 29, 29);
+}
+
+.instagram {
+    display: flex;
+    padding: 25px 30px;
+    border-radius: 12px;
+    height: 29px;
+    width: 500px;
+    border: 2px solid #EDE9E1;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.IGlogo {
+    margin-top: -10px;
+    display: flex;
+    gap: 12px;
+    text-align: center;
+}
+
+.instagram a {
+    margin-top: -10px;
+    letter-spacing: 0.9px;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+#Contactus {
+    padding: 20px 60px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+}
+
+.Contactusheading {
+    padding: 16px 0px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-size: 28px;
+    font-weight: 500;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+.contactussubheading {
+    letter-spacing: 0.9px;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.contactbox22 {
+    width: 320px;
+    background-color: #fff;
+    border: 2px solid #EDE9E1;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    margin: 40px auto 0 auto;
+    margin-bottom: 80px;
+}
+
+.instagram2 img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.IGlogo2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.IGlogo2 span {
+    letter-spacing: 0.9px;
+    font-weight: 500;
+    color: #222;
+    font-size: 16px;
+}
+
+.instagram2 p {
+    letter-spacing: 0.9px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+.instagram2 a {
+    letter-spacing: 0.9px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #000;
+    font-size: 15px;
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #EDE9E1;
+    padding: 20px 60px;
+    font-family: 'Poppins', sans-serif;
+    flex-wrap: wrap;
+}
+
+.copyright {
+    font-size: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+}
+
+.copyright span {
+    font-size: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+}
+
+footer nav {
+    display: flex;
+    gap: 30px;
+}
+
+footer nav a {
+    font-size: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+.madeby {
+    font-size: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+}
+
+.navmenu {
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.navmenu.active {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .navmenu {
+        display: none;
+        padding: 40px 50px;
+    }
+
+    #Menuicon {
+        display: block;
+    }
+
+    .navigations ul {
+        display: none;
+    }
+
+    .navbar {
+        padding: 16px 50px;
+        overflow: hidden;
+    }
+
+    .logo a {
+        font-size: 20px;
+    }
+
+    .navmenu {
+        padding: 50% 60px;
+        position: fixed;
+        top: 0px;
+        width: 100%;
+        height: 100vh;
+        background-color: white;
+    }
+
+    .navmenu ul {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+        list-style: none;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+    }
+
+    .navmenu a {
+        letter-spacing: 0.9px;
+        font-size: 18px;
+        font-weight: 500;
+        color: black;
+        text-decoration: none;
+    }
+
+    .navmenu a:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+        transition: 0.8s;
+    }
+
+    #Crossicon {
+        right: 40px;
+        top: 3rem;
+        position: absolute;
+        width: 32px;
+    }
+
+    .Hero-section {
+        padding: 16px 50px;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    .heroheadings {
+        padding: 50px 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .mainheading {
+        font-size: 26px;
+    }
+
+    .subheading {
+        font-size: 18px;
+    }
+
+    .heroctabtns {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.7rem;
+    }
+
+    .asideheroimg {
+        padding: 40px 50px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+    }
+
+    .heroimg {
+        width: 300px;
+        height: 300px;
+        outline: none;
+        border: none;
+        border-radius: 20px;
+    }
+
+    #Grievances {
+        padding: 16px 50px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        overflow: hidden;
+    }
+
+    .bookheading {
+        font-size: 24px;
+    }
+
+    .bookscontant {
+        padding: 16px 50px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        display: flex;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    .storybehindheading {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .Grievancesstory {
+        padding: 0px 50px;
+        width: 370px;
+    }
+
+    #Aboutus,
+    #Contactus {
+        padding: 16px 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .AbouthAuthorheading {
+        background-color: white;
+    }
+
+    .Authorcontant {
+        padding: 0px 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+
+    .Authorpara {
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        width: 370px;
+    }
+
+    .instagram {
+        width: 370px;
+    }
+
+    footer {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 20px;
+        gap: 40px;
+        overflow: hidden;
+    }
+
+    .copyright {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    footer nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    footer nav a {
+        font-size: 14px;
+    }
+
+    .madeby {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 992px) {
+    .navmenu {
+        display: none;
+        padding: 40px 80px;
+    }
+
+    #Menuicon {
+        display: block;
+    }
+
+    .navigations ul {
+        display: none;
+    }
+
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .logo a {
+        font-size: 20px;
+    }
+
+    .navmenu {
+        padding: 50% 60px;
+        position: fixed;
+        top: 0px;
+        width: 100%;
+        height: 100vh;
+        background-color: white;
+    }
+
+    .navmenu ul {
+        display: flex;
+        flex-direction: column;
+        gap: 4.5rem;
+        list-style: none;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+    }
+
+    .navmenu a {
+        letter-spacing: 0.9px;
+        font-size: 18px;
+        font-weight: 500;
+        color: black;
+        text-decoration: none;
+    }
+
+    .navmenu a:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+        transition: 0.8s;
+    }
+
+    #Crossicon {
+        right: 40px;
+        top: 3rem;
+        position: absolute;
+        width: 32px;
+    }
+
+    .Hero-section {
+        padding: 16px 20px;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .heroheadings {
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        padding: 50px 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .mainheading {
+        font-size: 29px;
+    }
+
+    .subheading {
+        font-size: 19.4px;
+    }
+
+    .heroctabtns {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.7rem;
+    }
+
+    .asideheroimg {
+        padding: 40px 0px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+    }
+
+    .heroimg {
+        width: 350px;
+        height: 350px;
+        outline: none;
+        border: none;
+        border-radius: 20px;
+    }
+
+    #Grievances {
+        padding: 16px 35px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+    }
+
+    .bookheading {
+        font-size: 24px;
+    }
+
+    .bookscontant {
+        padding: 16px 35px;
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        display: flex;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    .storybehindheading {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .Grievancesstory {
+        padding: 0px 35px;
+        width: 650px;
+    }
+
+    #Aboutus {
+        padding: 16px 35px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .AbouthAuthorheading {
+        background-color: white;
+    }
+
+    #Contactus {
+        padding: 16px 35px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .AbouthAuthorheading {
+        background-color: white;
+    }
+
+    .Authorcontant {
+        padding: 0px 35px;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .Authorpara {
+        justify-content: center;
+        text-align: center;
+        margin: auto;
+        max-width: 550px;
+        width: 100%;
+        line-height: 1.6;
+    }
+
+    .instagram {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    footer nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    footer nav a {
+        font-size: 14px;
+    }
+
+    .madeby {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .navbar,
+    .Hero-section,
+    #Grievances,
+    #Aboutus,
+    #Contactus,
+    footer {
+        padding: 16px 15px !important;
+    }
+
+    .heroimg,
+    .booksecimg img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+
+    .Grievancesstory,
+    .Authorpara,
+    .instagram {
+        width: 90%;
+        max-width: 320px;
+        margin: auto;
+        text-align: center;
+    }
+
+    .bookscontant,
+    .Authorcontant {
+        padding: 0 10px;
+        gap: 1rem;
+    }
+
+    .heroheadings {
+        padding: 40px 0;
+    }
+
+    .mainheading {
+        font-size: 22px;
+    }
+
+    .subheading {
+        font-size: 16px;
+    }
+
+    .heroctabtns a {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    footer nav {
+        gap: 6px;
+    }
+
+    footer nav a,
+    .copyright,
+    .madeby {
+        font-size: 13px;
+    }
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
